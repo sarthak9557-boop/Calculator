@@ -1,0 +1,50 @@
+
+#calculater{
+  margin: auto;
+  margin-top: 80px;
+  border: 3px solid black;
+  border-radius: 5px;
+  width: 200px;
+  background-color: rgb(235, 152, 152);
+}
+#display{
+  margin:10px ;
+  width: 87%;
+  height: 30px;
+ font-size: 25px;
+ background-color: rgb(250, 249, 248);
+}
+.butten-box{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  background-color: rgb(250, 235, 227);
+  
+}
+.butten{
+  color: rgb(104, 81, 81);
+  background-color: rgb(226, 235, 235);
+  width: 45px;
+  height: 45px;
+  margin: 3px;
+  box-shadow: 2px 2px 3px ;
+  transition: 2s;
+
+}
+.butten:active{
+ border-radius: 20px;
+} 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
